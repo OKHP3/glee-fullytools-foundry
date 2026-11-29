@@ -1,8 +1,12 @@
 # Download the 53 Glee-fully workflow plugins
 
-Choose a plugin name below to download its ZIP. The version beside it is the one that passed its two-turn workflow test in ChatGPT. The package ID links to its FoundRy source.
+**[Download all 53 plugins in one ZIP](https://github.com/OKHP3/glee-fullytools-foundry/releases/download/workflow-plugins-v3/glee-fully-all-53-workflow-plugins-v3.zip)** (88.8 MB). Extract the bundle once to get the 53 individual plugin ZIPs with their original filenames.
 
-The [combined release](https://github.com/OKHP3/glee-fullytools-foundry/releases/tag/workflow-plugins-v3) contains the same 53 public ZIPs published in the two earlier releases. To verify a download, compare its SHA-256 with the row for its filename in [SHA256SUMS.txt](https://github.com/OKHP3/glee-fullytools-foundry/releases/download/workflow-plugins-v3/SHA256SUMS.txt).
+**Bundle SHA-256** `f19c72e7ee2fa964780494e95492a81f1299a093a675d21e68ebd9210dbe78af`
+
+To download just one plugin, choose its name below. The version beside it is the one that passed its two-turn workflow test in ChatGPT. The package ID links to its FoundRy source.
+
+The [combined release](https://github.com/OKHP3/glee-fullytools-foundry/releases/tag/workflow-plugins-v3) contains the same 53 public ZIPs published in the two earlier releases. To verify an individual plugin ZIP, compare its SHA-256 with the row for its filename in [SHA256SUMS.txt](https://github.com/OKHP3/glee-fullytools-foundry/releases/download/workflow-plugins-v3/SHA256SUMS.txt).
 
 ## Personalizable Tools
 
