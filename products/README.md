@@ -37,6 +37,8 @@ The former repository URLs identify the sources for historical lookup.
 
 ## Portable skills and plugin packages
 
+The [workflow download index](workflow-downloads.md) lists all 53 tested public editions in one GitHub release. Each entry shows the tested version and links to the ZIP and the capability’s source folder.
+
 Each of the 50 capability pages links to its portable skill and behavioral
 evaluation cases. Fourteen skills have a v0.2.0 workflow with a two-turn
 ChatGPT acceptance record. See the [workflow release and results](workflow-acceptance.md)
@@ -44,7 +46,7 @@ for the tested versions and the observed outputs.
 The [remaining 39 workflow tests](remaining-workflow-acceptance.md) cover the
 rest of the private ChatGPT plugins, including the knowledge-file audit and
 the defects corrected during testing.
-Download the [39 public workflow packages](https://github.com/OKHP3/glee-fullytools-foundry/releases/tag/workflow-plugins-v2) or look up a single ZIP, its tested version, SHA-256 checksum and reference files in the [package register](remaining-workflow-packages.json).
+The [39-package register](remaining-workflow-packages.json) records their original release checksums and the public edition of each knowledge file.
 
 From the repository root, choose an output directory outside the checkout:
 
