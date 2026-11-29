@@ -76,14 +76,16 @@ class TechnologyVersionsTests(unittest.TestCase):
             self.assertEqual(AUDIT.latest('pypi', 'unused'), '1.0.0')
 
     def test_node_current_and_lts_are_separate(self):
-        payload = [{'version': 'v26.9.0', 'lts': False},
+        payload = [{'version': 'v27.0.0-alpha.0.1.1', 'lts': False},
+                   {'version': 'v26.9.0', 'lts': False},
                    {'version': 'v24.21.0', 'lts': 'Krypton'}]
         with patch.object(AUDIT, 'get_text', return_value=json.dumps(payload)):
             self.assertEqual(AUDIT.latest('node', 'unused'), '26.9.0')
             self.assertEqual(AUDIT.latest('node-lts', 'unused'), '24.21.0')
 
     def test_installed_node_uses_its_actual_release_channel(self):
-        payload = [{"version": "v26.9.0", "lts": False},
+        payload = [{"version": "v27.0.0-alpha.0.1.1", "lts": False},
+                   {"version": "v26.9.0", "lts": False},
                    {"version": "v25.0.0", "lts": False},
                    {"version": "v24.21.0", "lts": "Krypton"},
                    {"version": "v22.20.0", "lts": "Jod"}]
@@ -100,6 +102,13 @@ class TechnologyVersionsTests(unittest.TestCase):
                 self.assertEqual(AUDIT.exit_code([row], True), int(status == "update available"))
         with patch.object(AUDIT, "get_text", return_value="[]"):
             row = AUDIT.check(dict(kind="node-host", source="unused", current="26.9.0", policy="host"))
+            self.assertEqual(AUDIT.exit_code([row]), 2)
+
+    def test_node_feed_with_only_prereleases_is_incomplete(self):
+        payload = [{"version": "v27.0.0-alpha.0.1.1", "lts": False}]
+        with patch.object(AUDIT, "get_text", return_value=json.dumps(payload)):
+            row = AUDIT.check(dict(kind="node", source="unused", current="26.9.0", policy="informational"))
+            self.assertEqual(row["status"], "unknown")
             self.assertEqual(AUDIT.exit_code([row]), 2)
 
     def test_python_excludes_prerelease_and_compares_numerically(self):
