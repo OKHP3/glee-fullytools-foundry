@@ -4,9 +4,11 @@ Find the public plugin files for each of the 53 Glee-fully GPTs migrated in the 
 
 ## Read or download a plugin
 
+Use the [workflow download index](workflow-downloads.md) for the combined release of all 53 tested public editions.
+
 For observed behavior in ChatGPT and changes made after migration, see the [runtime test report for all 53 private plugins](hosted-plugin-runtime-tests.md).
 For the 14 completed workflows, see their [current releases and acceptance results](workflow-acceptance.md).
-For the other 39 workflows, use the [tested package register](remaining-workflow-packages.json) to download the release that includes the five subsequent fixes.
+For the other 39 workflows, the [tested package register](remaining-workflow-packages.json) records the five subsequent fixes and their knowledge-file comparisons.
 
 Open a package ID to browse its FoundRy directory. **Instructions** opens the migrated skill. **Starters** opens the full list of conversation starters from the original GPT Builder. **Manifest** opens the public plugin metadata, including its display name, description and native default prompts. The [tagged release](https://github.com/OKHP3/glee-fullytools-foundry/releases/tag/hosted-gpt-plugins-2026-11-24) provides one downloadable ZIP per package. To find a ZIP, search the release assets for the package ID followed by `-former-gpt-`.
 

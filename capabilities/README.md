@@ -2,6 +2,8 @@
 
 Start with Personalizable Tools for an overview, or choose a domain for a specific task.
 
+The [workflow download index](../products/workflow-downloads.md) lists all 53 plugin ZIPs by family with their tested versions.
+
 | Capability | Purpose |
 | --- | --- |
 | [Personalizable Tools](personalizable-tools/) | Find the right Glee-fully tool for a task and explore the seven domains of the toolbox. |
