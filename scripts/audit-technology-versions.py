@@ -46,6 +46,10 @@ def get_text(url: str) -> str:
         return data.decode("utf-8")
 
 
+def stable_node_releases(data: list[dict]) -> list[dict]:
+    return [item for item in data if re.fullmatch(r"v?\d+\.\d+\.\d+", item["version"])]
+
+
 def latest(kind: str, url: str) -> str:
     raw = get_text(url)
     if kind == "python":
@@ -58,7 +62,8 @@ def latest(kind: str, url: str) -> str:
         return found[0]
     data = json.loads(raw)
     if kind in {"node", "node-lts"}:
-        releases = [x["version"] for x in data if kind == "node" or x.get("lts")]
+        releases = [item["version"] for item in stable_node_releases(data)
+                    if kind == "node" or item.get("lts")]
         return max(releases, key=version).removeprefix("v")
     if kind == "pypi":
         releases = [v for v, files in data["releases"].items()
@@ -163,7 +168,7 @@ def check(row: dict) -> dict:
     row = row.copy()
     try:
         if row["kind"] == "node-host":
-            releases = json.loads(get_text(row["source"]))
+            releases = stable_node_releases(json.loads(get_text(row["source"])))
             installed_major = version(row["current"])[0]
             is_lts = any(item.get("lts") and version(item["version"])[0] == installed_major
                          for item in releases)
