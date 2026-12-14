@@ -15,4 +15,10 @@ Organize household tasks, bills, gift lists, calendars and items to resell.
 | [Lifestyle Wallboard](lifestyle-wallboard/) | Bring routines, habits, budget snapshots and pending tasks together on one dashboard. |
 | [Neighborly Bazaar](neighborly-bazaar/) | Prepare items for local resale with item photos, price comparisons and listing details. |
 
+## Design notes
+
+| Note | Purpose |
+| --- | --- |
+| [DominoOS](docs/dominoos-branch-orchestrated-lifeops.md) | Fan one dictated vision out into parallel AI workstreams and merge them back into a build pack. Preserved design, not a registered tool. |
+
 [All capabilities](../) · [Browse source files](source/) · [Catalog entry](https://github.com/OKHP3/glee-fullytools-foundry/blob/main/inventory/inventory-of-toolbox-tools-and-tool-ettes.md#tool--branch-05--glee-fully-organized-life) · [Import receipt](product.json)

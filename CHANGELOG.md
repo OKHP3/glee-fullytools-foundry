@@ -7,6 +7,9 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+### Added, December 12, 2026
+- DominoOS design note under Organized Life, preserved from a private capture dated 2026-06-14. It is source material, not a registered capability, so the migration register and canon are unchanged.
+
 ### Added, September 27, 2026
 - Portable capability direction: legacy GPT sources to skills, then host adapters.
 - Source-preserving draft derivation, portability records and evidence invalidation.
