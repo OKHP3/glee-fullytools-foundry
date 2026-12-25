@@ -4,7 +4,7 @@
   "sourceCommit": "ec322ecab5e7175c1ba016f6b2b9dadd4917b235",
   "sourceTree": "d507ae12cc4509560203c6f8b257c47222750fdf",
   "sourceLicense": "MIT",
-  "importMode": "exact-tree-snapshot",
+  "importMode": "sanitized-snapshot",
   "destinationTree": "665ff928644bcb289715f1fe7a99e2cafa4ea50b",
   "importCommit": "1c95bd8ccf4a6a93c366b8707cb1d0ff9c828717",
   "initialImport": {
