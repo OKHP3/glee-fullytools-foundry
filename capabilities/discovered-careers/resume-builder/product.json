@@ -4,8 +4,8 @@
   "sourceCommit": "abb7723181aea9a06df2c9a56949edf699b3be52",
   "sourceTree": "f310ad6723c1bb0d699002c31e715c6a94a1879f",
   "sourceLicense": "MIT",
-  "importMode": "exact-tree-snapshot",
-  "destinationTree": "f310ad6723c1bb0d699002c31e715c6a94a1879f",
+  "importMode": "sanitized-snapshot",
+  "destinationTree": "1f0fa6bab6b4af6fadde661596fddc19f7f1761a",
   "importCommit": "1c95bd8ccf4a6a93c366b8707cb1d0ff9c828717",
   "initialImport": {
     "commit": "5a4de290c044d58ebd0a021a9a074de9f6ca60fd",
@@ -2256,8 +2256,8 @@
     },
     {
       "path": "examples/resume-sample-library.md",
-      "gitBlob": "99b17d84f043e14c446c5057d51fe470c58a4d04",
-      "sha256": "0c4b0c2faabb5627a935741e087792a9f64d57c05564e2464ca66db258d7aa63",
+      "gitBlob": "232dea44b6859636763ee04efb63964883def742",
+      "sha256": "f260f5e53c2bea06bd0c02d927139cadffe615f2caf537257da1cefb7013e89a",
       "mode": "100644"
     },
     {
