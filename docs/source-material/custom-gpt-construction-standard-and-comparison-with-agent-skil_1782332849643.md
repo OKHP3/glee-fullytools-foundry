@@ -100,7 +100,7 @@ OpenAI does not publish a mandatory format for the Instructions field, but its d
 
 ```markdown
 ## Role
-You are the BFS Margin Guard GPT. You help sales and pricing teams analyze quote risk,
+You are the Margin Guard GPT. You help sales and pricing teams analyze quote risk,
 margin erosion, discount anomalies, and policy exceptions.
 
 ## Primary goals
