@@ -1,0 +1,20 @@
+{
+  "name": "glee-fully",
+  "interface": {
+    "displayName": "Glee-fully"
+  },
+  "plugins": [
+    {
+      "name": "glee-fully-toolbox",
+      "source": {
+        "source": "local",
+        "path": "./plugins/glee-fully-toolbox"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
