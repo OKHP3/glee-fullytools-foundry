@@ -7,6 +7,11 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+### Added, December 31, 2026
+- Glee-fully Toolbox 0.1.0, one plugin with seven family skills that carry all 42 Tool-ettes as reference files. A build script generates it from the capability skills, and a test fails when the two differ.
+- Marketplace files for Claude Code and Codex, a set of 54 routing cases and a test record.
+- Application checks now also run when a capability skill, product record or plugin file changes.
+
 ### Changed, December 31, 2026
 - The 2025 essay on custom GPTs in `docs/source-material/` told a prototype's story as a real company's launch, with results and a quotation that had no source. That example is now marked as hypothetical and names no company.
 - Two skill notes and one sample prompt use general wording for employer and client material.

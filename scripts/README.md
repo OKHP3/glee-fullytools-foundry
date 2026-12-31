@@ -32,6 +32,7 @@ as a canonical source.
 | [`sync-report.py`](sync-report.py) | Generates a sync posture report for the parent foundry relay relationship | Before governance sync or reporting |
 | [`validate-manifest.py`](validate-manifest.py) | Extended manifest validation — checks field values, not just presence | Full manifest compliance check |
 | [`audit-technology-versions.py`](audit-technology-versions.py) | Checks live Python and Mermaid release metadata against the static template | Monthly via GitHub Actions, or on demand |
+| [`build-toolbox-plugin.py`](build-toolbox-plugin.py) | Builds the seven-skill Glee-fully Toolbox plugin and its two marketplace files, or checks that they match their sources | After changing a Tool-ette skill or `products/toolbox-plugin.json` |
 | [`check-markdown-links.py`](check-markdown-links.py) | Validates relative links in the maintained repository, governed folder indexes, and opt-in pilot handoff notes | Before merging documentation, prompt, or governed-content changes |
 | [`gen-skills-readme.py`](../.agents/skills/okhp3-skill-cataloger/scripts/gen-skills-readme.py) | Checks the generated Agent Skills catalog markers and relative links without writing the catalog | Before opening a pull request that changes `.agents/skills/` |
 | [`foundry-authoring-qa.mjs`](foundry-authoring-qa.mjs) | Runs the isolated browser journey for authoring, package inspection, recovery, themes and overflow | When a Playwright-compatible driver is installed |

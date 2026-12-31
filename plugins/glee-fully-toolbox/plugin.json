@@ -1,0 +1,47 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "glee-fully-toolbox",
+  "version": "0.1.0",
+  "description": "Seven everyday-life skills from Glee-fully Personalizable Tools: careers, collections, food, travel, home life, wellness notes and identifying what you found.",
+  "author": {
+    "name": "Jamie Hill",
+    "url": "https://overkillhill.com"
+  },
+  "homepage": "https://glee-fully.tools/",
+  "repository": "https://github.com/OKHP3/glee-fullytools-foundry",
+  "license": "MIT",
+  "keywords": [
+    "everyday-life",
+    "careers",
+    "collections",
+    "meal-planning",
+    "travel",
+    "organization",
+    "wellness"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Glee-fully Toolbox",
+        "shortDescription": "Seven everyday-life helpers",
+        "longDescription": "Say what you need in plain words. Glee-fully Toolbox can write a résumé, plan dinners around an allergy, track where you hid the gifts, fit a side trip into a layover, sort a messy week, prepare symptom notes for a doctor's visit, or help work out what you're looking at. Seven skills cover careers, collections, food, travel, home life, wellness notes and identifying things. It works from what you type or attach. It has no account, server or storage of its own, so copy anything you want to keep. The wellness skill keeps records and doesn't diagnose, set doses or replace emergency care.",
+        "websiteURL": "https://glee-fully.tools/",
+        "supportURL": "https://glee-fully.tools/contact/",
+        "privacyPolicyURL": "https://glee-fully.tools/legal/#privacy",
+        "termsOfServiceURL": "https://glee-fully.tools/legal/",
+        "defaultPrompt": [
+          "My brain is a pile of sticky notes. What do I do first today?",
+          "Plan three dinners for two and turn them into a shopping list.",
+          "Help me write down the gifts I've bought and where I hid them."
+        ],
+        "developerName": "Jamie Hill",
+        "category": "Productivity",
+        "capabilities": [
+          "skills"
+        ],
+        "logo": "./assets/icon.png",
+        "composerIcon": "./assets/icon.png"
+      }
+    }
+  }
+}

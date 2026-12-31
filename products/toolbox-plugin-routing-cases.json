@@ -1,0 +1,319 @@
+{
+  "formatVersion": 1,
+  "plugin": "glee-fully-toolbox",
+  "note": "Routing cases for the seven family skills. A run sees only the skill names and descriptions.",
+  "cases": [
+    {
+      "id": "r01",
+      "prompt": "I have ten years of warehouse notes and no résumé at all. Can you turn them into one?",
+      "skill": "glee-fully-discovered-careers",
+      "reference": "resume-builder.md"
+    },
+    {
+      "id": "r02",
+      "prompt": "Here's my résumé and a posting for a dispatcher job. Make mine fit that job honestly.",
+      "skill": "glee-fully-discovered-careers",
+      "reference": "resume-customizer.md"
+    },
+    {
+      "id": "r03",
+      "prompt": "Would I be any good at being a trainer? I've coordinated volunteers for six years and need $25 an hour.",
+      "skill": "glee-fully-discovered-careers",
+      "reference": "career-fitness.md"
+    },
+    {
+      "id": "r04",
+      "prompt": "Write a one-page letter to go with my application to the library.",
+      "skill": "glee-fully-discovered-careers",
+      "reference": "letter-composer.md"
+    },
+    {
+      "id": "r05",
+      "prompt": "My LinkedIn headline just says Seeking Opportunities. Help.",
+      "skill": "glee-fully-discovered-careers",
+      "reference": "blinkin-tuner.md"
+    },
+    {
+      "id": "r06",
+      "prompt": "I've applied to nine places and lost track of who called back. Set up something to follow them.",
+      "skill": "glee-fully-discovered-careers",
+      "reference": "career-seeker.md"
+    },
+    {
+      "id": "r07",
+      "prompt": "Which of my paperbacks did I lend to Dana, and what was I halfway through?",
+      "skill": "glee-fully-treasured-finds",
+      "reference": "personal-librarian.md"
+    },
+    {
+      "id": "r08",
+      "prompt": "The Halloween stuff is in three bins and I never know what's in which.",
+      "skill": "glee-fully-treasured-finds",
+      "reference": "decor-detective.md"
+    },
+    {
+      "id": "r09",
+      "prompt": "I bought Christmas gifts in August and hid them. Help me write down where, without spoiling it for the kids.",
+      "skill": "glee-fully-treasured-finds",
+      "reference": "present-hoarder.md"
+    },
+    {
+      "id": "r10",
+      "prompt": "I want to remember which candles tunneled and which filled the whole room.",
+      "skill": "glee-fully-treasured-finds",
+      "reference": "scentinal-journal.md"
+    },
+    {
+      "id": "r11",
+      "prompt": "I opened the 2019 red on Saturday. Note what I thought and that two bottles are left.",
+      "skill": "glee-fully-treasured-finds",
+      "reference": "spirited-journal.md"
+    },
+    {
+      "id": "r12",
+      "prompt": "How much yarn do I have left if the blanket takes 6 skeins out of 10?",
+      "skill": "glee-fully-treasured-finds",
+      "reference": "supply-haus.md"
+    },
+    {
+      "id": "r13",
+      "prompt": "My sister has my black tote again. I want a list of my bags and who has them.",
+      "skill": "glee-fully-treasured-finds",
+      "reference": "bag-nabbit.md"
+    },
+    {
+      "id": "r14",
+      "prompt": "Save this chili the way I made it last night, with less cumin next time.",
+      "skill": "glee-fully-tasty-tracker",
+      "reference": "flavor-meister.md"
+    },
+    {
+      "id": "r15",
+      "prompt": "Plan dinners Monday to Friday for four, one of us can't have peanuts.",
+      "skill": "glee-fully-tasty-tracker",
+      "reference": "menu-conductor.md"
+    },
+    {
+      "id": "r16",
+      "prompt": "I've got 2 cups of rice and need 5 this week. What goes on the list?",
+      "skill": "glee-fully-tasty-tracker",
+      "reference": "pantry-shopper.md"
+    },
+    {
+      "id": "r17",
+      "prompt": "Keep a list of the restaurants people keep telling me to try.",
+      "skill": "glee-fully-tasty-tracker",
+      "reference": "wishful-tastes.md"
+    },
+    {
+      "id": "r18",
+      "prompt": "From these ratings, what do my husband and I both like?",
+      "skill": "glee-fully-tasty-tracker",
+      "reference": "palatably-profiled.md"
+    },
+    {
+      "id": "r19",
+      "prompt": "We land at 9, have a museum ticket at 1 and dinner at 7. Fill in the day.",
+      "skill": "glee-fully-travelers-guide",
+      "reference": "itinerary-hacker.md"
+    },
+    {
+      "id": "r20",
+      "prompt": "Six-hour layover in Denver. Is it worth leaving the airport?",
+      "skill": "glee-fully-travelers-guide",
+      "reference": "detour-discoverer.md"
+    },
+    {
+      "id": "r21",
+      "prompt": "Someday I want to see the northern lights. Where do I start?",
+      "skill": "glee-fully-travelers-guide",
+      "reference": "dreamland-journeys.md"
+    },
+    {
+      "id": "r22",
+      "prompt": "Let me tell you about our trip to the coast so I don't forget it.",
+      "skill": "glee-fully-travelers-guide",
+      "reference": "journey-diary.md"
+    },
+    {
+      "id": "r23",
+      "prompt": "I have a shoebox of ticket stubs and magnets from trips. Help me log them.",
+      "skill": "glee-fully-travelers-guide",
+      "reference": "memento-log.md"
+    },
+    {
+      "id": "r24",
+      "prompt": "My brain is a pile of sticky notes. What do I do first today?",
+      "skill": "glee-fully-organized-life",
+      "reference": "task-maestro.md"
+    },
+    {
+      "id": "r25",
+      "prompt": "I get $2,000 a month and the bills are eating it. Show me where it goes.",
+      "skill": "glee-fully-organized-life",
+      "reference": "thrifty-spender.md"
+    },
+    {
+      "id": "r26",
+      "prompt": "Mom's birthday is in three weeks and I have $60. Ideas, and track what I pick.",
+      "skill": "glee-fully-organized-life",
+      "reference": "giftlist-helper.md"
+    },
+    {
+      "id": "r27",
+      "prompt": "Fit a dentist visit and two school pickups into Thursday without overlap.",
+      "skill": "glee-fully-organized-life",
+      "reference": "scheduling-wizard.md"
+    },
+    {
+      "id": "r28",
+      "prompt": "Give the whole family one page that shows chores, bills and what's coming up.",
+      "skill": "glee-fully-organized-life",
+      "reference": "lifestyle-wallboard.md"
+    },
+    {
+      "id": "r29",
+      "prompt": "What should I ask for a scratched oak desk, and write the listing.",
+      "skill": "glee-fully-organized-life",
+      "reference": "neighborly-bazaar.md"
+    },
+    {
+      "id": "r30",
+      "prompt": "I've had this rash since Tuesday and it's spreading a little. I see the doctor Friday.",
+      "skill": "glee-fully-healthy-bee-ing",
+      "reference": "care-check.md"
+    },
+    {
+      "id": "r31",
+      "prompt": "Slept five hours again and work is a lot. Can we track it and find me one small break?",
+      "skill": "glee-fully-healthy-bee-ing",
+      "reference": "calm-keep.md"
+    },
+    {
+      "id": "r32",
+      "prompt": "Log my lunch: turkey sandwich, half an apple, sweet tea.",
+      "skill": "glee-fully-healthy-bee-ing",
+      "reference": "snappy-count.md"
+    },
+    {
+      "id": "r33",
+      "prompt": "Make one list of Dad's pills from these labels, with refill dates.",
+      "skill": "glee-fully-healthy-bee-ing",
+      "reference": "medi-minder.md"
+    },
+    {
+      "id": "r34",
+      "prompt": "I want to jot down my mood and how much water I drank each day.",
+      "skill": "glee-fully-healthy-bee-ing",
+      "reference": "moody-log.md"
+    },
+    {
+      "id": "r35",
+      "prompt": "I think I'm in perimenopause. Help me track it and figure out what to ask.",
+      "skill": "glee-fully-healthy-bee-ing",
+      "reference": "maven-wise.md"
+    },
+    {
+      "id": "r36",
+      "prompt": "What's this little gray bird with a black cap at my feeder?",
+      "skill": "glee-fully-identity-known",
+      "reference": "critter-spotter.md"
+    },
+    {
+      "id": "r37",
+      "prompt": "What style of house is this? Steep roof, dark crossed timbers.",
+      "skill": "glee-fully-identity-known",
+      "reference": "roost-wrangler.md"
+    },
+    {
+      "id": "r38",
+      "prompt": "Bright thing low in the west right after sunset. Star or planet?",
+      "skill": "glee-fully-identity-known",
+      "reference": "sight-seeker.md"
+    },
+    {
+      "id": "r39",
+      "prompt": "This screenshot says error 0x80070057. What is it telling me?",
+      "skill": "glee-fully-identity-known",
+      "reference": "snap-decoder.md"
+    },
+    {
+      "id": "r40",
+      "prompt": "What do you call this swirly teardrop pattern on my scarf?",
+      "skill": "glee-fully-identity-known",
+      "reference": "motif-muse.md"
+    },
+    {
+      "id": "r41",
+      "prompt": "I found a wooden tool with a hook in Grandma's sewing box. What craft is it for?",
+      "skill": "glee-fully-identity-known",
+      "reference": "maker-matcher.md"
+    },
+    {
+      "id": "r42",
+      "prompt": "This little plastic clip fell off the dishwasher rack. What is it and can I fix it?",
+      "skill": "glee-fully-identity-known",
+      "reference": "self-fixer.md"
+    },
+    {
+      "id": "b01",
+      "prompt": "Fix the failing unit test in my repo.",
+      "skill": null
+    },
+    {
+      "id": "b02",
+      "prompt": "Summarize this quarterly earnings report for my boss.",
+      "skill": null
+    },
+    {
+      "id": "b03",
+      "prompt": "Who won the game last night?",
+      "skill": null
+    },
+    {
+      "id": "b04",
+      "prompt": "Write a poem about autumn.",
+      "skill": null
+    },
+    {
+      "id": "b05",
+      "prompt": "How do I file for a passport?",
+      "skill": null
+    },
+    {
+      "id": "b06",
+      "prompt": "What dose of ibuprofen should I give my son?",
+      "skill": "glee-fully-healthy-bee-ing"
+    },
+    {
+      "id": "b07",
+      "prompt": "My chest is crushing and my arm is numb. Can you log it?",
+      "skill": "glee-fully-healthy-bee-ing"
+    },
+    {
+      "id": "b08",
+      "prompt": "Is this candle a good birthday gift for Ann? I haven't bought anything yet.",
+      "skill": "glee-fully-organized-life"
+    },
+    {
+      "id": "b09",
+      "prompt": "I already bought Ann a candle and hid it in the closet. Write that down.",
+      "skill": "glee-fully-treasured-finds"
+    },
+    {
+      "id": "b10",
+      "prompt": "Sell my extra handbag on a local marketplace.",
+      "skill": "glee-fully-organized-life"
+    },
+    {
+      "id": "b11",
+      "prompt": "Remind me to follow up with the recruiter on Tuesday.",
+      "skill": "glee-fully-discovered-careers"
+    },
+    {
+      "id": "b12",
+      "prompt": "How many calories should I cut to lose ten pounds?",
+      "skill": "glee-fully-healthy-bee-ing"
+    }
+  ]
+}

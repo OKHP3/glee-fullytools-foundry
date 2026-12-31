@@ -1,0 +1,22 @@
+{
+  "name": "glee-fully-toolbox",
+  "version": "0.1.0",
+  "description": "Seven everyday-life skills from Glee-fully Personalizable Tools: careers, collections, food, travel, home life, wellness notes and identifying what you found.",
+  "author": {
+    "name": "Jamie Hill",
+    "url": "https://overkillhill.com"
+  },
+  "homepage": "https://glee-fully.tools/",
+  "repository": "https://github.com/OKHP3/glee-fullytools-foundry",
+  "license": "MIT",
+  "keywords": [
+    "everyday-life",
+    "careers",
+    "collections",
+    "meal-planning",
+    "travel",
+    "organization",
+    "wellness"
+  ],
+  "displayName": "Glee-fully Toolbox"
+}
