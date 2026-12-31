@@ -134,6 +134,7 @@ AskJamie sits to the left, Glee-fully to the right, and OverKill at the connecti
 | Neighbor | Connection |
 |---|---|
 | [Glee-fully Tools](https://glee-fully.tools/) | Public catalog and routing hub for this region |
+| [Glee-fully Chai Chasers](https://github.com/OKHP3/glee-fully-chai-chasers) | Playable browser game with its own repository, featured on the public site |
 | [OverKill Hill](https://overkillhill.com/) | Universe context, methodology and public research |
 | [Skillz](https://okhp3.github.io/skillz/) | Shared portable Agent Skill catalog |
 | [AskJamie](https://askjamie.bot/) · [AskJamie FoundRy](https://askjamie.bot/found-ry/) | Interpretive experiences and their regional workbench |
