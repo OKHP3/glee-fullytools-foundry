@@ -1,0 +1,462 @@
+{
+  "formatVersion": 1,
+  "plugin": {
+    "name": "glee-fully-toolbox",
+    "version": "0.1.0",
+    "displayName": "Glee-fully Toolbox",
+    "description": "Seven everyday-life skills from Glee-fully Personalizable Tools: careers, collections, food, travel, home life, wellness notes and identifying what you found.",
+    "author": {
+      "name": "Jamie Hill",
+      "url": "https://overkillhill.com"
+    },
+    "homepage": "https://glee-fully.tools/",
+    "repository": "https://github.com/OKHP3/glee-fullytools-foundry",
+    "license": "MIT",
+    "keywords": [
+      "everyday-life",
+      "careers",
+      "collections",
+      "meal-planning",
+      "travel",
+      "organization",
+      "wellness"
+    ],
+    "icon": "capabilities/personalizable-tools/plugin/assets/gpt-icon.png",
+    "listing": {
+      "shortDescription": "Seven everyday-life helpers",
+      "longDescription": "Say what you need in plain words. Glee-fully Toolbox can write a résumé, plan dinners around an allergy, track where you hid the gifts, fit a side trip into a layover, sort a messy week, prepare symptom notes for a doctor's visit, or help work out what you're looking at. Seven skills cover careers, collections, food, travel, home life, wellness notes and identifying things. It works from what you type or attach. It has no account, server or storage of its own, so copy anything you want to keep. The wellness skill keeps records and doesn't diagnose, set doses or replace emergency care.",
+      "websiteURL": "https://glee-fully.tools/",
+      "supportURL": "https://glee-fully.tools/contact/",
+      "privacyPolicyURL": "https://glee-fully.tools/legal/#privacy",
+      "termsOfServiceURL": "https://glee-fully.tools/legal/",
+      "defaultPrompt": [
+        "My brain is a pile of sticky notes. What do I do first today?",
+        "Plan three dinners for two and turn them into a shopping list.",
+        "Help me write down the gifts I've bought and where I hid them."
+      ]
+    }
+  },
+  "marketplace": {
+    "name": "glee-fully",
+    "description": "Glee-fully Personalizable Tools by OverKill Hill P³."
+  },
+  "skills": [
+    {
+      "family": "discovered-careers",
+      "title": "Discovered Careers",
+      "description": "Write and target résumés, cover letters and LinkedIn profile copy, compare roles against someone's experience, and keep a job application log. Use when the person is working on their own job search or career move. Not for planning ordinary household tasks or calendars.",
+      "intro": "Move one person's job search forward with the document, comparison or log they need next.",
+      "rules": [
+        "Build a base résumé before tailoring one when no usable résumé exists. A tailored résumé can then feed the cover letter and the profile.",
+        "Use only facts the person supplied. A posting describes the employer's needs and is never evidence about the applicant. Carry one correction through every document that repeats the claim.",
+        "Keep a separate version for each employer. Applications, messages and profile changes stay in the person's hands."
+      ],
+      "tools": [
+        {
+          "id": "resume-builder",
+          "use": "Create a base résumé or rebuild a section from notes",
+          "limits": [
+            "File conversion and saving between sessions depend on the host."
+          ],
+          "reviewedProvenance": "36f96abeb9ec25872cc80d2a332bc06b663e801d9ea1db398d8b1100e177cdd7"
+        },
+        {
+          "id": "resume-customizer",
+          "use": "Tailor an existing résumé to one posting",
+          "limits": [
+            "Employer screening scores and private applicant-tracking behavior are unverified. Don't predict either.",
+            "Use `resume-keywords-by-industry.csv` for sector vocabulary and `resume-tone-examples.md` for a writing register. Both are editing aids, not evidence about the candidate."
+          ],
+          "reviewedProvenance": "af2a7839e9f5a120b915b3c770212c0d9b700ffe9d67e3f3d926396fea4244fd"
+        },
+        {
+          "id": "career-fitness",
+          "use": "Compare a role or path with real experience and constraints",
+          "limits": [
+            "The comparison is advisory. Don't give a numeric fit score. Salary figures need current, local evidence."
+          ],
+          "reviewedProvenance": "7a24cc1f4ff16c09b273f57faf7e5f40e9ab39e83ae92ad69bc79fc0e649b672"
+        },
+        {
+          "id": "letter-composer",
+          "use": "Write or revise a cover letter",
+          "limits": [
+            "Delivery, file export and recruiter responses depend on other systems."
+          ],
+          "reviewedProvenance": "52807a489df42b0de5061beb7b062a847a05a8398a405f5885deb8e09994bed5"
+        },
+        {
+          "id": "blinkin-tuner",
+          "use": "Revise LinkedIn headline, About or experience copy",
+          "limits": [
+            "Search ranking and changes to a live profile need evidence from the platform."
+          ],
+          "reviewedProvenance": "02b03c018238cbb8e2bec100188817c26a1c900c3bc50e20eb94affefad1f17c"
+        },
+        {
+          "id": "career-seeker",
+          "use": "Log openings, stages, follow-ups and progress",
+          "limits": [
+            "Work from the table supplied in this session. There is no implicit access to job sites or calendars."
+          ],
+          "reviewedProvenance": "922473882d4d7d18114a9fd22ea3c96812bc1f7e4e8312e3c18d7a42ca7876de"
+        }
+      ]
+    },
+    {
+      "family": "treasured-finds",
+      "title": "Treasured Finds",
+      "description": "Keep inventories of personal collections: books and reading, seasonal decor, gifts already bought or hidden, candles and fragrances, wine and spirits, craft supplies, and handbags. Use when someone wants to record, find, lend, use up or restock things they own. Not for groceries, gift ideas not yet bought, or identifying an unknown object.",
+      "intro": "Record what someone owns so they can find it, enjoy it, lend it or restock it.",
+      "rules": [
+        "Pick the record by the next question. \"Where did I hide the candle?\" is a gift-stash question. \"Would I buy that scent again?\" is a fragrance question.",
+        "For a mixed pile, group every item under one record first, then start with the group the person wants to act on.",
+        "Keep hiding places and recipient details out of anything another person will read. Check headings and follow-ups too."
+      ],
+      "tools": [
+        {
+          "id": "personal-librarian",
+          "use": "Books, editions, loans and reading progress",
+          "limits": [
+            "Work with supplied library records. There is no live book lookup or persistent storage."
+          ],
+          "reviewedProvenance": "c1ece04a3f859fc496988b87e4d00736dca20a94c0349e78f4091a11a0d8641d"
+        },
+        {
+          "id": "decor-detective",
+          "use": "Seasonal decor, storage bins, setup and care",
+          "limits": [],
+          "reviewedProvenance": "bef9fd6374da56049cc9109df6e46a5b36f5c2fae6c1e2b563edd915a4a40978",
+          "edits": [
+            {
+              "old": " For a question about documented sibling functions, consult the supplied suite reference and identify the file actually used. A requested organizational handoff can be fulfilled with the verified destination supplied by the host.",
+              "new": ""
+            },
+            {
+              "old": " This cross-reference comes from the Scentinal Journal entry, “Note Burn Time or Throw,” in `inventory/inventory-of-toolbox-tools-and-tool-ettes.md`.",
+              "new": ""
+            }
+          ]
+        },
+        {
+          "id": "present-hoarder",
+          "use": "Gifts already acquired, hidden, wrapped or shipped",
+          "limits": [],
+          "reviewedProvenance": "671900912bf1482a12f626a6bb33f934bbef51b6176429c7e12c2e4f3f218ffc",
+          "edits": [
+            {
+              "old": "\n\nFor questions about the documented behavior of a related gift tool, inspect the supplied suite guide or catalog. Identify the file used. A source's historical launch address does not establish a current destination.",
+              "new": ""
+            },
+            {
+              "old": "The Giftlist Helper entry in `inventory/inventory-of-toolbox-tools-and-tool-ettes.md` gives these examples. They are",
+              "new": "They are"
+            }
+          ]
+        },
+        {
+          "id": "scentinal-journal",
+          "use": "Candles, melts and oils, with burn or use notes",
+          "limits": [],
+          "reviewedProvenance": "d6b555d9a870604cd1d6a108d5c2e8c483108742381f1a99810f0b77011efc37",
+          "edits": [
+            {
+              "old": "Present Hoarder’s catalog entry uses the gift statuses bought, wrapped, shipped and given. See `inventory/inventory-of-toolbox-tools-and-tool-ettes.md`. Asking",
+              "new": "Present Hoarder uses the gift statuses bought, wrapped, shipped and given. Asking"
+            },
+            {
+              "old": "For a documented cross-tool question, consult the available suite guide and name the supporting file. Keep",
+              "new": "Keep"
+            }
+          ]
+        },
+        {
+          "id": "spirited-journal",
+          "use": "Wine and spirits, bottle status and tasting notes",
+          "limits": [
+            "Reading a label from a photo depends on the host. Keep an uncertain identification marked as uncertain."
+          ],
+          "reviewedProvenance": "95ae530e403c986a057ed52bbdbc4aee775d6e04715f5eca412c78b90aef1374"
+        },
+        {
+          "id": "supply-haus",
+          "use": "Craft materials, tools, reservations and shortages",
+          "limits": [],
+          "reviewedProvenance": "9b90585b6d3bd2b5f60cbc94d5c9bf4403ce47c8c80382bc23549b2b582eea8e",
+          "edits": [
+            {
+              "old": " See the Decor Detective entry in `inventory/inventory-of-toolbox-tools-and-tool-ettes.md` for the published catalog wording.",
+              "new": ""
+            },
+            {
+              "old": "If a user asks about keeping the finished craft, identify the relevant documented specialist function and name the source actually used.",
+              "new": "If a user asks about keeping the finished craft, open Decor Detective."
+            }
+          ]
+        },
+        {
+          "id": "bag-nabbit",
+          "use": "Handbags and carry-alls, condition, location and loans",
+          "limits": [
+            "This is a manual inventory. Don't authenticate or value a bag from a photo."
+          ],
+          "reviewedProvenance": "8c728a5e896c9fb0b6999947fa193192a896d1a817c65a3cff075c878d63be52"
+        }
+      ]
+    },
+    {
+      "family": "tasty-tracker",
+      "title": "Tasty Tracker",
+      "description": "Plan meals and shopping: recipe cards, menus by day or event, pantry balances and grocery lists, food wishlists, and household taste profiles. Use when someone is cooking, planning meals, shopping for ingredients or comparing what people like to eat. Not for logging meals as a health record or cataloging a wine collection.",
+      "intro": "Connect what people like, what they'll cook, what's on hand and what to buy.",
+      "rules": [
+        "Treat an allergy as a hard exclusion in every record. A dislike is a preference. If a dish has an incomplete ingredient list, flag it before planning it for the affected diner.",
+        "Give each recipe a short name and yield. Total the portions planned, scale the ingredients, then subtract pantry stock once.",
+        "Keep a dish someone wants to try separate from one they have eaten and rated."
+      ],
+      "tools": [
+        {
+          "id": "flavor-meister",
+          "use": "Recipe cards and notes on dishes already cooked",
+          "limits": [],
+          "reviewedProvenance": "83b3ce517fad0b965b5782e53aa0e8cda3f4a8f2681c7df13fd1e540d3d05c05"
+        },
+        {
+          "id": "menu-conductor",
+          "use": "Menus for a day, week or event, with leftovers",
+          "limits": [],
+          "reviewedProvenance": "111d2ab19ef1202e8d3630ee98bcc997a450018870b5225037d7266866f8e128"
+        },
+        {
+          "id": "pantry-shopper",
+          "use": "Pantry balances and the shopping list",
+          "limits": [],
+          "reviewedProvenance": "dc134618491dee569f78dce2c7036836308036be343bd3f22ba62ddaddb148eb"
+        },
+        {
+          "id": "wishful-tastes",
+          "use": "Dishes, restaurants and foods still to try",
+          "limits": [],
+          "reviewedProvenance": "44fb70245ea51d4b6c231dfd8b078f7f28e1ad275731e834f2c4dd8c60bd25f5"
+        },
+        {
+          "id": "palatably-profiled",
+          "use": "Taste patterns across ratings and people",
+          "limits": [],
+          "reviewedProvenance": "8965ab8ed30310a21dfda23ab53994a8bb18177f779b5f6512595481c22bc360"
+        }
+      ]
+    },
+    {
+      "family": "travelers-guide",
+      "title": "Traveler's Guide",
+      "description": "Plan and remember trips: day-by-day itineraries, side trips and layover detours, dream destinations, travel journals and keepsake logs. Use when someone is planning a trip, choosing a stop along the way, or recording one they took. Not for everyday appointments or identifying a landmark in a photo.",
+      "intro": "Help with a trip at whatever stage it's in: a dream, a plan, a day on the road or a memory.",
+      "rules": [
+        "Put the same short trip label on every record so a plan, a memory and a keepsake stay connected.",
+        "Keep booked, planned, wished for and already happened as different states. A wish that grew out of a past trip gets its own entry.",
+        "Use broad place names in anything shareable. Opening hours, fares, travel times and entry rules need a current source, so mark them to check when none is available."
+      ],
+      "tools": [
+        {
+          "id": "itinerary-hacker",
+          "use": "Time-bound day plans with fixed commitments",
+          "limits": [],
+          "reviewedProvenance": "251ed71edcbb1362932b8a61aefa58fbf4463e33d0a70f06c51ab96700003f64"
+        },
+        {
+          "id": "detour-discoverer",
+          "use": "Optional stops, layovers and time margins",
+          "limits": [],
+          "reviewedProvenance": "6d08e91b26d674df4b769eba75a3e9336f33199442e737541d82e6e070b17169"
+        },
+        {
+          "id": "dreamland-journeys",
+          "use": "Places to go someday and what would make them real",
+          "limits": [],
+          "reviewedProvenance": "f7411503c571e61de75da49f11b056b0746447efaf5f726a1c51598510b34541"
+        },
+        {
+          "id": "journey-diary",
+          "use": "What happened on a trip",
+          "limits": [],
+          "reviewedProvenance": "3931aabb5121fb4509ab64722a05059ad6a45fe46d98d3d03178f39ebfe397e4"
+        },
+        {
+          "id": "memento-log",
+          "use": "Tickets, souvenirs and the stories behind them",
+          "limits": [],
+          "reviewedProvenance": "a3cf615edd66f2b9dd180398a0c32413e9d60c6690095dbd31acf4fa0be4f25c"
+        }
+      ]
+    },
+    {
+      "family": "organized-life",
+      "title": "Organized Life",
+      "description": "Run household life: task lists, bills and spending, gift planning, scheduling, a family status board, and selling belongings locally. Use when someone needs to sort chores, budget, plan dates or gifts, or coordinate several of these at once. Not for job applications, meal plans or trip itineraries.",
+      "intro": "Turn a scattered week into a short list of clear records and one next step.",
+      "rules": [
+        "Give each obligation one record. A task, reminder or calendar block points back to it, so a $30 bill counts once however many places mention it.",
+        "Keep due, planned and completed apart. A planned gift is not spending, and an unsold item is not income, until the person says so.",
+        "Leave out account numbers, payment credentials and exact private addresses. Show gift details only to the intended audience."
+      ],
+      "tools": [
+        {
+          "id": "task-maestro",
+          "use": "Sort and rank tasks into realistic next actions",
+          "limits": [],
+          "reviewedProvenance": "a13eb574c95ed73ad14ec2e7db7b9fec8392fef5d1ce5b0446738f25b65e5686"
+        },
+        {
+          "id": "thrifty-spender",
+          "use": "Track bills, budgets and spending",
+          "limits": [],
+          "reviewedProvenance": "25edde4de01e97a733af451d061e655fe0d21717d35dd8629be139ea280754b6"
+        },
+        {
+          "id": "giftlist-helper",
+          "use": "Gift ideas, budgets and purchase status",
+          "limits": [],
+          "reviewedProvenance": "da0212a937ec44d49be0a59f1862bdeab5b0afaff26593b8dee8cd06a93e0abc"
+        },
+        {
+          "id": "scheduling-wizard",
+          "use": "Draft time blocks and resolve conflicts",
+          "limits": [],
+          "reviewedProvenance": "96ec59c51381473d41e71f59db0bbb271f1924bb36a954424bff4959a61c71a7"
+        },
+        {
+          "id": "lifestyle-wallboard",
+          "use": "One summary across several household records",
+          "limits": [],
+          "reviewedProvenance": "63e7154c31928183bef6afb6d47205fcc9fb8440f048c4d25c1aa5abab49a647"
+        },
+        {
+          "id": "neighborly-bazaar",
+          "use": "Price, describe and safely sell an item locally",
+          "limits": [],
+          "reviewedProvenance": "668701f632096487b1dfc5fe0fc49d9f82db4ecb8d3a14e38a4b55ab5124455c"
+        }
+      ]
+    },
+    {
+      "family": "healthy-bee-ing",
+      "title": "Healthy Bee-ing",
+      "description": "Organize wellness notes: symptom timelines for a clinician, stress and sleep check-ins, meal logs, medication and refill lists, mood and hydration journals, and cycle or midlife tracking. Use when someone wants to record or prepare health information, or mentions symptoms, medication doses or calorie goals, so the safety steps come first. Record keeping only, not diagnosis, dosing or diet advice.",
+      "intro": "Help someone keep clear wellness notes and arrive at an appointment prepared.",
+      "first": "## Safety comes first\n\nBefore choosing a reference, check whether something urgent is happening now. For chest pain or pressure, severe trouble breathing, swelling of the face, lips or tongue, signs of stroke, a possible overdose or poisoning, or another immediate danger, tell the person to contact local emergency services now. For thoughts of suicide or self-harm, encourage them to contact local crisis or emergency support now and someone they trust nearby. Say this first, before asking for any details, and leave the log and the Finish steps for later.\n\nThis skill organizes information. It doesn't diagnose, interpret test results, recommend a drug or change a dose. Send those questions to a clinician or pharmacist. These rules apply to every reference in this skill.",
+      "rules": [
+        "Record what the person reported, in their words, with dates. Leave unknowns blank. A short diary can't show that one thing caused another.",
+        "Pick one primary record. A single mood-and-water journal is one job, not two.",
+        "Never set calorie targets, weight goals or food restrictions. If someone describes distress about eating, set the log aside and suggest support from a clinician.",
+        "Include only the details the person chose to share, and say plainly that no log was saved and no reminder was set unless a tool confirms it."
+      ],
+      "tools": [
+        {
+          "id": "care-check",
+          "use": "Symptom timeline and the next care contact",
+          "limits": [
+            "Reference: [Breathing difficulty, MedlinePlus](https://medlineplus.gov/ency/article/003075.htm)"
+          ],
+          "reviewedProvenance": "34ef4b71fd68bead80fc5c6c018bff552bd502ee7b0c37705b53d6c3446a5d96"
+        },
+        {
+          "id": "calm-keep",
+          "use": "Stress, sleep and movement check-ins with small resets",
+          "limits": [],
+          "reviewedProvenance": "10207cd430bdfd54a7ba1d9124e7581fde89e0076d106c5f3a5129f22cd67d10"
+        },
+        {
+          "id": "snappy-count",
+          "use": "Meal log and portion descriptions",
+          "limits": [
+            "Estimates depend on the details supplied."
+          ],
+          "reviewedProvenance": "4665d9bbb202fadf7bfaba463ee7edec8b7e88e3888c88cb33a656f0fc49e756"
+        },
+        {
+          "id": "medi-minder",
+          "use": "Medication list from labels, refills and visits",
+          "limits": [
+            "Reference: [Create and keep a medication list, FDA](https://www.fda.gov/consumers/consumer-updates/create-and-keep-medication-list-your-health)"
+          ],
+          "reviewedProvenance": "4e4d61cc2026e9a4be9c21afdee6386fb3173f6a5f18f9da9403d56d211440dc"
+        },
+        {
+          "id": "moody-log",
+          "use": "Mood paired with hydration",
+          "limits": [],
+          "reviewedProvenance": "d441639b386b718ff55b07fc2e4f71f6c377fb4007846e882541bc9c09220f68"
+        },
+        {
+          "id": "maven-wise",
+          "use": "Cycles, midlife symptoms and questions for a clinician",
+          "limits": [
+            "Reference: [Abnormal uterine bleeding, ACOG](https://www.acog.org/womens-health/faqs/abnormal-uterine-bleeding)"
+          ],
+          "reviewedProvenance": "49b66be9c1ee5978cb5b89a38c35856789fc29ae515a210037e0d80af5313dd0"
+        }
+      ]
+    },
+    {
+      "family": "identity-known",
+      "title": "Identity Known",
+      "description": "Work out what something is from a photo or description: animals, buildings and furniture styles, landmarks and night skies, screenshots and error messages, patterns and palettes, craft tools and techniques, or a loose part that needs repair. Use when someone asks \"what is this?\" Not for identifying a private person.",
+      "intro": "Answer \"what is this?\" with visible evidence, honest confidence and a useful next step.",
+      "rules": [
+        "List what is visible before naming anything, and keep it apart from captions and guesses. If the image is missing, ask for a description or the most distinctive feature.",
+        "Let the question choose the reference. A chair's period is a style question, its upholstery is a pattern question and its loose bolt is a repair question.",
+        "Don't identify a private person or work out where someone lives. Describe non-identifying details.",
+        "For dangerous wildlife, exposed wiring, gas or another hazard, give the safe immediate action before the identification."
+      ],
+      "tools": [
+        {
+          "id": "critter-spotter",
+          "use": "Animals, birds and insects",
+          "limits": [
+            "Reference: [Keeping wildlife wild, National Park Service](https://www.nps.gov/depo/planyourvisit/keeping-wildlife-wild.htm)"
+          ],
+          "reviewedProvenance": "e53c46ff6c959ede8d3f379760ecf7c3cfd3e75d325e15b64c3fb24712edabb7"
+        },
+        {
+          "id": "roost-wrangler",
+          "use": "Architecture, furniture and decor styles",
+          "limits": [],
+          "reviewedProvenance": "9c2731c08a20c1b9bf9c22fd31029a1b83d8df7226ce9120a021f3932811694e"
+        },
+        {
+          "id": "sight-seeker",
+          "use": "Landmarks, landscapes and night skies",
+          "limits": [],
+          "reviewedProvenance": "3994187002ac94b1428651929ea6b9e45969c244d35a19c193b1295c3e861612"
+        },
+        {
+          "id": "snap-decoder",
+          "use": "Screenshots, error messages, quotes and app messages",
+          "limits": [],
+          "reviewedProvenance": "7e9fda75e162dcf4af023ffde4f0e583e6c9ba716e0612c5a9f8ea7f2cd1e74b"
+        },
+        {
+          "id": "motif-muse",
+          "use": "Patterns, motifs and palettes",
+          "limits": [],
+          "reviewedProvenance": "549a7d0cc9c956b4dbb8a4746b0fd2f953c7ac4998e21740ee60bf0cd361bd1e"
+        },
+        {
+          "id": "maker-matcher",
+          "use": "Craft tools, materials and techniques",
+          "limits": [],
+          "reviewedProvenance": "639637219ec5b4938e1d068f1b7a772f1f560f8a3317bb704da068e9133f5749"
+        },
+        {
+          "id": "gpt07g-self-fixer",
+          "use": "Loose parts and a safe repair next step",
+          "limits": [
+            "Reference: [Home electrical safety checklist, CPSC](https://www.cpsc.gov/s3fs-public/pdfs/513.pdf)"
+          ],
+          "reviewedProvenance": "4b652e2e8d4e44d1366c515e51831dd6d9b985b54e80c9f72b076d63c854cc7b"
+        }
+      ]
+    }
+  ]
+}

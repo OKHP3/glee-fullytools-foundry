@@ -35,6 +35,10 @@ authenticated lookup of every former repository verified their removal. Use
 the destination in the [register](migration-map.json) for ongoing work.
 The former repository URLs identify the sources for historical lookup.
 
+## One plugin for the whole Toolbox
+
+The [Glee-fully Toolbox](../plugins/glee-fully-toolbox/README.md) combines the 42 Tool-ettes into seven skills, one for each Tool family. The [test record](toolbox-plugin-tests.md) lists what has been checked. It adds to the separate packages below and replaces none of them.
+
 ## Portable skills and plugin packages
 
 The [workflow download index](workflow-downloads.md) lists all 53 tested public editions in one GitHub release. Each entry shows the tested version and links to the ZIP and the capability’s source folder.
