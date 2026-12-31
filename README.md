@@ -136,7 +136,7 @@ AskJamie sits to the left, Glee-fully to the right, and OverKill at the connecti
 | [Glee-fully Tools](https://glee-fully.tools/) | Public catalog and routing hub for this region |
 | [OverKill Hill](https://overkillhill.com/) | Universe context, methodology and public research |
 | [Skillz](https://okhp3.github.io/skillz/) | Shared portable Agent Skill catalog |
-| [AskJamie](https://askjamie.bot/) · [AskJamie FoundRy](https://github.com/OKHP3/askjamie-foundry) | Interpretive experiences and their regional workbench |
+| [AskJamie](https://askjamie.bot/) · [AskJamie FoundRy](https://askjamie.bot/found-ry/) | Interpretive experiences and their regional workbench |
 | [OverKill Found-Ry](https://github.com/OKHP3/overkill-hill-foundry) | OverKill's own builder and a reciprocal mentoring pattern |
 
 Mentoring travels in both directions. Runtime ownership, databases and private records stay distinct. The [seven-element research report](docs/research/okhp3-universe-2026-09-07/report.html) records the evidence and boundaries.

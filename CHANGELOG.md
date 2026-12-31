@@ -7,6 +7,9 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+### Changed, December 31, 2026
+- The README and the workbench's universe list link AskJamie FoundRy to its public page on askjamie.bot, because its repository is private.
+
 ### Added, December 12, 2026
 - DominoOS design note under Organized Life, preserved from a private capture dated 2026-06-14. It is source material, not a registered capability, so the migration register and canon are unchanged.
 
