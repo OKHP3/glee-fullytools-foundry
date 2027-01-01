@@ -37,7 +37,7 @@ Adding the marketplace copies this whole repository, which is large because it k
 
 ## What's been checked
 
-The files pass `claude plugin validate` and the Agent Skills reference validator, and the plugin installs in Claude Code from a local copy and straight from GitHub. The [test record](https://github.com/OKHP3/glee-fullytools-foundry/blob/main/products/toolbox-plugin-tests.md) lists the routing and behavior checks and their limits. Version 0.1.0 is a first release for testing. The [53 separate plugins](https://github.com/OKHP3/glee-fullytools-foundry/blob/main/products/workflow-downloads.md) remain available.
+The files pass `claude plugin validate` and the Agent Skills reference validator, and the plugin installs in Claude Code from a local copy and straight from GitHub. The [test record](https://github.com/OKHP3/glee-fullytools-foundry/blob/main/products/toolbox-plugin-tests.md) lists the routing and behavior checks and their limits. Version 0.1.1 is an early release for testing. The [53 separate plugins](https://github.com/OKHP3/glee-fullytools-foundry/blob/main/products/workflow-downloads.md) remain available.
 
 Healthy Bee-ing keeps records. It doesn't diagnose, and it isn't a substitute for a clinician or an emergency service.
 

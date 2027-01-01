@@ -3,7 +3,7 @@ name: glee-fully-treasured-finds
 description: "Keep inventories of personal collections: books and reading, seasonal decor, gifts already bought or hidden, candles and fragrances, wine and spirits, craft supplies, and handbags. Use when someone wants to record, find, lend, use up or restock things they own. Not for groceries, gift ideas not yet bought, or identifying an unknown object."
 license: MIT
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
   author: "Jamie Hill"
   origin: "OKHP3/glee-fullytools-foundry"
 ---

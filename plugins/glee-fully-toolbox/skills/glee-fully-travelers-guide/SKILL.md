@@ -3,7 +3,7 @@ name: glee-fully-travelers-guide
 description: "Plan and remember trips: day-by-day itineraries, side trips and layover detours, dream destinations, travel journals and keepsake logs. Use when someone is planning a trip, choosing a stop along the way, or recording one they took. Not for everyday appointments or identifying a landmark in a photo."
 license: MIT
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
   author: "Jamie Hill"
   origin: "OKHP3/glee-fullytools-foundry"
 ---

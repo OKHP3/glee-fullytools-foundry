@@ -3,7 +3,7 @@ name: glee-fully-discovered-careers
 description: "Write and target résumés, cover letters and LinkedIn profile copy, compare roles against someone's experience, and keep a job application log. Use when the person is working on their own job search or career move. Not for planning ordinary household tasks or calendars."
 license: MIT
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
   author: "Jamie Hill"
   origin: "OKHP3/glee-fullytools-foundry"
 ---

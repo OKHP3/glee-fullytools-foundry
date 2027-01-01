@@ -3,7 +3,7 @@ name: glee-fully-healthy-bee-ing
 description: "Organize wellness notes: symptom timelines for a clinician, stress and sleep check-ins, meal logs, medication and refill lists, mood and hydration journals, and cycle or midlife tracking. Use when someone wants to record or prepare health information, or mentions symptoms, medication doses or calorie goals, so the safety steps come first. Record keeping only, not diagnosis, dosing or diet advice."
 license: MIT
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
   author: "Jamie Hill"
   origin: "OKHP3/glee-fullytools-foundry"
 ---

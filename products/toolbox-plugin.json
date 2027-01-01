@@ -2,7 +2,7 @@
   "formatVersion": 1,
   "plugin": {
     "name": "glee-fully-toolbox",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "displayName": "Glee-fully Toolbox",
     "description": "Seven everyday-life skills from Glee-fully Personalizable Tools: careers, collections, food, travel, home life, wellness notes and identifying what you found.",
     "author": {
@@ -225,7 +225,13 @@
           "id": "menu-conductor",
           "use": "Menus for a day, week or event, with leftovers",
           "limits": [],
-          "reviewedProvenance": "111d2ab19ef1202e8d3630ee98bcc997a450018870b5225037d7266866f8e128"
+          "reviewedProvenance": "111d2ab19ef1202e8d3630ee98bcc997a450018870b5225037d7266866f8e128",
+          "edits": [
+            {
+              "old": "Scale quantities by planned yield divided by recipe yield.",
+              "new": "Scale quantities by planned yield divided by recipe yield. If some portions leave out an ingredient, scale that ingredient by only the portions that contain it."
+            }
+          ]
         },
         {
           "id": "pantry-shopper",
