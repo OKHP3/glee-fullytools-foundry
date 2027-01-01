@@ -7,6 +7,10 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+### Changed, January 1, 2027
+- `LICENSE.md` and the README now say that parts with their own license file, such as the Glee-fully Toolbox plugin, follow that license.
+- The Toolbox plugin test record includes an install straight from GitHub.
+
 ### Added, December 31, 2026
 - Glee-fully Toolbox 0.1.0, one plugin with seven family skills that carry all 42 Tool-ettes as reference files. A build script generates it from the capability skills, and a test fails when the two differ.
 - Marketplace files for Claude Code and Codex, a set of 54 routing cases and a test record.
