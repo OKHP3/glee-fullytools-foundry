@@ -3,7 +3,7 @@ name: glee-fully-tasty-tracker
 description: "Plan meals and shopping: recipe cards, menus by day or event, pantry balances and grocery lists, food wishlists, and household taste profiles. Use when someone is cooking, planning meals, shopping for ingredients or comparing what people like to eat. Not for logging meals as a health record or cataloging a wine collection."
 license: MIT
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
   author: "Jamie Hill"
   origin: "OKHP3/glee-fullytools-foundry"
 ---

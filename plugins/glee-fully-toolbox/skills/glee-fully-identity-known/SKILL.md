@@ -3,7 +3,7 @@ name: glee-fully-identity-known
 description: "Work out what something is from a photo or description: animals, buildings and furniture styles, landmarks and night skies, screenshots and error messages, patterns and palettes, craft tools and techniques, or a loose part that needs repair. Use when someone asks \"what is this?\" Not for identifying a private person."
 license: MIT
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
   author: "Jamie Hill"
   origin: "OKHP3/glee-fullytools-foundry"
 ---

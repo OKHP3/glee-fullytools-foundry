@@ -3,7 +3,7 @@ name: glee-fully-organized-life
 description: "Run household life: task lists, bills and spending, gift planning, scheduling, a family status board, and selling belongings locally. Use when someone needs to sort chores, budget, plan dates or gifts, or coordinate several of these at once. Not for job applications, meal plans or trip itineraries."
 license: MIT
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
   author: "Jamie Hill"
   origin: "OKHP3/glee-fullytools-foundry"
 ---

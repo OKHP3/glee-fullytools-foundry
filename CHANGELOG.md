@@ -10,6 +10,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 ### Changed, January 1, 2027
 - `LICENSE.md` and the README now say that parts with their own license file, such as the Glee-fully Toolbox plugin, follow that license.
 - The Toolbox plugin test record includes an install straight from GitHub.
+- Glee-fully Toolbox 0.1.1: Menu Conductor scales an ingredient by only the portions that contain it, so a beef-free portion no longer adds beef to the shopping list. The separate Menu Conductor workflow plugin is unchanged.
 
 ### Added, December 31, 2026
 - Glee-fully Toolbox 0.1.0, one plugin with seven family skills that carry all 42 Tool-ettes as reference files. A build script generates it from the capability skills, and a test fails when the two differ.
