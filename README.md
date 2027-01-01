@@ -88,7 +88,7 @@ The application binds only to loopback, stores private working data in the Git-i
 
 This is an owner-local application. Public or multiuser hosting requires a separate architecture and release decision. The repository root, `web-templates/` and private working data must never be served as a website.
 
-Source visibility does not grant unrestricted reuse. [LICENSE.md](LICENSE.md) contains the proprietary terms; its historical private-repository label does not describe current GitHub visibility.
+Source visibility does not grant unrestricted reuse. [LICENSE.md](LICENSE.md) contains the proprietary terms and names the exception for parts that carry their own MIT license, such as the Glee-fully Toolbox plugin; its historical private-repository label does not describe current GitHub visibility.
 
 ## Canon and source library
 

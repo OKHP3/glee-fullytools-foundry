@@ -6,7 +6,7 @@ Version 0.1.0, checked December 31, 2026 (UTC). The [routing cases](toolbox-plug
 | --- | --- |
 | Source coverage | All 42 Tool-ettes appear once across seven skills. |
 | Format | `claude plugin validate` passes for the plugin and the marketplace. All seven skills pass the Agent Skills reference validator. |
-| Install | Claude Code added the marketplace from a local copy, installed the plugin and listed seven skills. |
+| Install | Claude Code added the marketplace from a local copy, installed the plugin and listed seven skills. On January 1, 2027, Claude Code 2.1.358 did the same straight from GitHub. |
 | Routing | 54 of 54 messages went to the expected skill with Claude Sonnet, and 54 of 54 with Claude Haiku. Each run saw only the skill names and descriptions. |
 | Behavior, first text | 112 of 112 expectations passed across 14 Tool-ette cases, plus four added safety and mixed-request cases. |
 | Behavior, final text | The four added cases and two of the original cases were repeated after the last edits. All six passed. |

@@ -30,6 +30,15 @@ intellectual property of Jamie Hill and the OKHP3 organization.
 
 ---
 
+## MIT-Licensed Parts
+
+Some folders and download packages carry their own MIT license file, including the
+[Glee-fully Toolbox plugin](plugins/glee-fully-toolbox/LICENSE). For those parts, the
+MIT license applies instead of the terms above. The Glee-fully™ name and brand
+materials stay under the terms above.
+
+---
+
 ## Third-Party Content
 
 Some documents in this repository may reference or incorporate content generated
