@@ -8,7 +8,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 ## [Unreleased]
 
 ### Changed, January 1, 2027
-- `LICENSE.md` and the README now say that parts with their own MIT license file, such as the Glee-fully Toolbox plugin, follow that license.
+- `LICENSE.md` and the README now say that parts with their own license file, such as the Glee-fully Toolbox plugin, follow that license.
 - The Toolbox plugin test record includes an install straight from GitHub.
 
 ### Added, December 31, 2026
