@@ -9,7 +9,7 @@ Canonical agent guidance for the Glee-fully Branch 04e repository.
 - Project type: GPT Tool-ette scaffold and knowledge-bundle archive
 - Current checkout: Git repository on `main`, tracking `origin/main`
 - Related project: `https://github.com/OKHP3/glee-fully-gpt04-travelers-guide`
-- Notion anchor from prior project metadata: `https://app.notion.com/p/f262f2cb317242fcace1dcab4fa80c52`
+- Notion anchor from prior project metadata: private, link removed
 
 ## Purpose and status
 

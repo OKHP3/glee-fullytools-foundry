@@ -7,7 +7,7 @@
 - Declared product purpose: 07d, Snap Decoder, an image content analysis and object identification assistant.
 - Current repository status: pre-implementation scaffold with a retained Agent Skills workspace. The repository has no product runtime.
 - GitHub repository: https://github.com/OKHP3/glee-fully-gpt07d-snap-decoder
-- Notion anchor retained from existing project guidance: https://app.notion.com/p/7d83ef9121bf4303a524e97e70e2501c
+- Notion anchor retained from existing project guidance: private, link removed
 
 ## Mission, users, and vision
 

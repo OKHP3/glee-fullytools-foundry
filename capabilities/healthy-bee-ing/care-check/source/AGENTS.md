@@ -15,7 +15,7 @@ only `@AGENTS.md`, so Claude-specific work follows this guide too.
 - Current status: implementation and deployment status for Care Check are unknown
   from this repository. Do not describe it as live, production-ready, or tested.
 - GitHub: https://github.com/OKHP3/glee-fully-gpt06a-care-check
-- Notion anchor recorded by the repository: https://app.notion.com/p/d5ec46203c30484fbe62bd869aac0735
+- Notion anchor recorded by the repository: private, link removed
 
 ## Purpose, mission, and vision
 

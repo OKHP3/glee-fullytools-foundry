@@ -6,7 +6,7 @@
 - Project: 02d Scentinal Journal
 - Type: prompt and agent-guidance repository; no executable application is present
 - GitHub: https://github.com/OKHP3/glee-fully-gpt02d-scentinal-journal
-- Existing Notion anchor: https://app.notion.com/p/3ba1938ecbe14aa68c8f4fda37d6042f
+- Existing Notion anchor: private, link removed
 - License: MIT
 - Related project: [glee-fully-gpt02-treasured-finds](https://github.com/OKHP3/glee-fully-gpt02-treasured-finds)
 

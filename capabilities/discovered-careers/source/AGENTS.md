@@ -5,7 +5,7 @@
 - Suite: Glee-fully Personalizable Tools
 - Branch: 01, Discovered Careers
 - Repository: https://github.com/OKHP3/glee-fully-gpt01-discovered-careers
-- Notion anchor recorded by the project: https://app.notion.com/p/aa83b49f2ac84274924eb97b8cdbb1b5
+- Notion anchor recorded by the project: private, link removed
 - Project type: single Git repository containing prompt and product-design documentation
 - Repository status: early-stage draft. No executable application is present in this checkout.
 

@@ -9,7 +9,7 @@ This is the canonical agent guide for the repository root. `CLAUDE.md` contains 
 - **Suite:** Glee-fully
 - **Branch:** 04, Traveler's Guide
 - **Repository:** `https://github.com/OKHP3/glee-fully-gpt04-travelers-guide`
-- **Notion anchor listed by the repository:** `https://app.notion.com/p/5f9f1804cff747deb24905304a9c1db4`
+- **Notion anchor listed by the repository:** private, link removed
 - **Repository type:** Git repository containing planning and prompt-design documents
 - **Confirmed status:** Early-stage documentation scaffold. No application or service implementation is present in the tracked root files.
 - **License:** MIT, as stated in `LICENSE`

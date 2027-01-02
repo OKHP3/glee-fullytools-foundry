@@ -5,7 +5,7 @@
 - **Suite:** Glee-fully, Branch 07.
 - **Recorded type:** GPT Tool-ette.
 - **Repository:** `https://github.com/OKHP3/glee-fully-gpt07g-self-fixer`.
-- **Recorded Notion anchor:** `https://app.notion.com/p/78f02efd129c414b8e3d1ddf9b3bab73`.
+- **Recorded Notion anchor:** private, link removed.
 - **Current repository status:** Pre-implementation scaffold, re-confirmed by the 2026-07-24 audit. There is no application source, manifest, runtime configuration, test suite, build configuration, or deployment configuration in this repository.
 - **License:** MIT, as recorded in [LICENSE](LICENSE).
 

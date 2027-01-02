@@ -16,6 +16,10 @@ dotfiles, original licenses and bundled tools. For a legacy repository link,
 find its former name in the register and open the same path under the mapped
 `source/` directory. Links into other services retain their original access rules.
 
+Nineteen source trees have since had private details removed. Their receipts read
+`sanitized-snapshot` and name the reason in the register, and their `destinationTree`
+no longer equals their `sourceTree`. The other 31 still match.
+
 The first import copied a selection of public files, prepared excerpts and
 recorded matching shared tools. Its evidence remains available through
 `initialImport` and the historical [shared tooling index](shared-tooling.json).
