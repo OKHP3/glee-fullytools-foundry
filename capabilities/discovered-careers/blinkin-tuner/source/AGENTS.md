@@ -8,7 +8,7 @@
 - **Repository type:** Git repository containing documentation and seeded agent skills
 - **Current status:** Scaffold or pre-implementation. No application runtime is present in this checkout.
 - **License:** MIT, copyright OverKill Hill P³, 2026
-- **Notion anchor:** `https://app.notion.com/p/f2111beaf2324e349cfed82b9862078a`
+- **Notion anchor:** private, link removed
 
 ## Purpose, mission, and vision
 

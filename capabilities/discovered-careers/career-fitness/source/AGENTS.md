@@ -8,7 +8,7 @@
 - License: MIT
 - Repository type: single-root Git repository containing documentation and agent-skill assets
 - Current status: Career Fitness scaffold plus a migrated Agent Skill library. No Career Fitness application implementation, product runtime, or deployment configuration is present.
-- External project anchor: [Notion project page](https://app.notion.com/p/4779215a0ee34a9d8b2579456a86f194)
+- External project anchor: Notion project page (private, link removed)
 
 ## Purpose and scope
 

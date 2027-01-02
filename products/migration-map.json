@@ -63,10 +63,10 @@
       "sourceCommit": "fa2cc76c57bce40042edd0638a397ba5bbdab5a6",
       "sourceTree": "081ef0a60ebab4c6b0dff14d473bb8931e9a5252",
       "sourceLicense": "MIT",
-      "publicHistoryReview": "The complete pinned source tree is public. Original upstream commit history is retained separately.",
-      "importMode": "exact-tree-snapshot",
+      "publicHistoryReview": "The complete pinned source tree is public. Original upstream commit history is retained separately. Owner-approved exception 2027-01-01: a link to a private Notion page was removed from AGENTS.md, so destinationTree differs from sourceTree.",
+      "importMode": "sanitized-snapshot",
       "importCommit": "1c95bd8ccf4a6a93c366b8707cb1d0ff9c828717",
-      "destinationTree": "081ef0a60ebab4c6b0dff14d473bb8931e9a5252",
+      "destinationTree": "f387ddaab2030bb93dde8872cf9830af65f7288b",
       "status": "skill-draft",
       "skills": [
         {
@@ -153,10 +153,10 @@
       "sourceCommit": "ec322ecab5e7175c1ba016f6b2b9dadd4917b235",
       "sourceTree": "d507ae12cc4509560203c6f8b257c47222750fdf",
       "sourceLicense": "MIT",
-      "publicHistoryReview": "The complete pinned source tree is public. Original upstream commit history is retained separately. Owner-approved exception 2026-12-25: a real employer name and matching systems line were genericized in the sample resume library, so destinationTree differs from sourceTree.",
+      "publicHistoryReview": "The complete pinned source tree is public. Original upstream commit history is retained separately. Owner-approved exception 2026-12-25: a real employer name and matching systems line were genericized in the sample resume library, so destinationTree differs from sourceTree. Owner-approved exception 2027-01-01: a link to a private Notion page was removed from AGENTS.md, so destinationTree differs from sourceTree.",
       "importMode": "sanitized-snapshot",
       "importCommit": "1c95bd8ccf4a6a93c366b8707cb1d0ff9c828717",
-      "destinationTree": "665ff928644bcb289715f1fe7a99e2cafa4ea50b",
+      "destinationTree": "91d26bc3551138cc7ba94648edc57a706358f219",
       "status": "skill-draft",
       "skills": [
         {
@@ -207,10 +207,10 @@
       "sourceCommit": "10027b298ed61ed5e70109614dd71fbe179f5cd3",
       "sourceTree": "4ac49507d86ced670e98ff0cefbc69bb8c2660ad",
       "sourceLicense": "MIT",
-      "publicHistoryReview": "The complete pinned source tree is public. Original upstream commit history is retained separately.",
-      "importMode": "exact-tree-snapshot",
+      "publicHistoryReview": "The complete pinned source tree is public. Original upstream commit history is retained separately. Owner-approved exception 2027-01-01: a link to a private Notion page was removed from AGENTS.md, so destinationTree differs from sourceTree.",
+      "importMode": "sanitized-snapshot",
       "importCommit": "1c95bd8ccf4a6a93c366b8707cb1d0ff9c828717",
-      "destinationTree": "4ac49507d86ced670e98ff0cefbc69bb8c2660ad",
+      "destinationTree": "d41edb20c96151bef17a951c2d1d71e4adfbf167",
       "status": "skill-draft",
       "skills": [
         {
@@ -315,10 +315,10 @@
       "sourceCommit": "621169e68441ed2ec2938ebafdcf5c4278615a2a",
       "sourceTree": "9fecdcd10bf194e458d703a6c3ce82735e1af013",
       "sourceLicense": "MIT",
-      "publicHistoryReview": "The complete pinned source tree is public. Original upstream commit history is retained separately.",
-      "importMode": "exact-tree-snapshot",
+      "publicHistoryReview": "The complete pinned source tree is public. Original upstream commit history is retained separately. Owner-approved exception 2027-01-01: a link to a private Notion page was removed from AGENTS.md, so destinationTree differs from sourceTree.",
+      "importMode": "sanitized-snapshot",
       "importCommit": "1c95bd8ccf4a6a93c366b8707cb1d0ff9c828717",
-      "destinationTree": "9fecdcd10bf194e458d703a6c3ce82735e1af013",
+      "destinationTree": "de1d7105a5afc54d123346d8a69de5cefb42c180",
       "status": "skill-draft",
       "skills": [
         {
@@ -621,10 +621,10 @@
       "sourceCommit": "2cb1c0bc3ec006b9e1fab214e88083e2e65b6057",
       "sourceTree": "c5630a83806469df3151c7f9219bc7519b2683a7",
       "sourceLicense": "MIT",
-      "publicHistoryReview": "The complete pinned source tree is public. Original upstream commit history is retained separately.",
-      "importMode": "exact-tree-snapshot",
+      "publicHistoryReview": "The complete pinned source tree is public. Original upstream commit history is retained separately. Owner-approved exception 2027-01-01: a link to a private Notion page was removed from AGENTS.md, so destinationTree differs from sourceTree.",
+      "importMode": "sanitized-snapshot",
       "importCommit": "1c95bd8ccf4a6a93c366b8707cb1d0ff9c828717",
-      "destinationTree": "c5630a83806469df3151c7f9219bc7519b2683a7",
+      "destinationTree": "e7eec29cbf3fd8f194a3f9caec22bfddf60148f1",
       "status": "skill-draft",
       "skills": [
         {
@@ -720,10 +720,10 @@
       "sourceCommit": "8e38f44f54cfde24a3a920ca836fd99e286b6674",
       "sourceTree": "e33c880e10d2d0eacfe8c52fc64ddc5a6f25f4d4",
       "sourceLicense": "MIT",
-      "publicHistoryReview": "The complete pinned source tree is public. Original upstream commit history is retained separately.",
-      "importMode": "exact-tree-snapshot",
+      "publicHistoryReview": "The complete pinned source tree is public. Original upstream commit history is retained separately. Owner-approved exception 2027-01-01: a link to a private Notion page was removed from AGENTS.md, so destinationTree differs from sourceTree.",
+      "importMode": "sanitized-snapshot",
       "importCommit": "1c95bd8ccf4a6a93c366b8707cb1d0ff9c828717",
-      "destinationTree": "e33c880e10d2d0eacfe8c52fc64ddc5a6f25f4d4",
+      "destinationTree": "236ea716dd9cc835ad5a8f544a71220d2aead592",
       "status": "skill-draft",
       "skills": [
         {
@@ -1134,10 +1134,10 @@
       "sourceCommit": "28f7342723f55b10d194c63c4ce18260ad086d1e",
       "sourceTree": "9bc331f8c0a50798d4e136c6de92e98784e86b23",
       "sourceLicense": "MIT",
-      "publicHistoryReview": "The complete pinned source tree is public. Original upstream commit history is retained separately.",
-      "importMode": "exact-tree-snapshot",
+      "publicHistoryReview": "The complete pinned source tree is public. Original upstream commit history is retained separately. Owner-approved exception 2027-01-01: a link to a private Notion page was removed from AGENTS.md, so destinationTree differs from sourceTree.",
+      "importMode": "sanitized-snapshot",
       "importCommit": "1c95bd8ccf4a6a93c366b8707cb1d0ff9c828717",
-      "destinationTree": "9bc331f8c0a50798d4e136c6de92e98784e86b23",
+      "destinationTree": "d75644cd7c119c4b18f927d51835c79af8edeb2e",
       "status": "skill-draft",
       "skills": [
         {
@@ -1269,10 +1269,10 @@
       "sourceCommit": "affa38e9ee49d04aaedb03b3ee3752eb5e572480",
       "sourceTree": "0e710ea42c9c9bf3133a6afe07b2083b988fdc6f",
       "sourceLicense": "MIT",
-      "publicHistoryReview": "The complete pinned source tree is public. Original upstream commit history is retained separately.",
-      "importMode": "exact-tree-snapshot",
+      "publicHistoryReview": "The complete pinned source tree is public. Original upstream commit history is retained separately. Owner-approved exception 2027-01-01: a link to a private Notion page was removed from AGENTS.md, so destinationTree differs from sourceTree.",
+      "importMode": "sanitized-snapshot",
       "importCommit": "1c95bd8ccf4a6a93c366b8707cb1d0ff9c828717",
-      "destinationTree": "0e710ea42c9c9bf3133a6afe07b2083b988fdc6f",
+      "destinationTree": "841b86256fc2621dfbba8afdfc211101cff2d8a3",
       "status": "skill-draft",
       "skills": [
         {
@@ -1359,10 +1359,10 @@
       "sourceCommit": "07b01c223de98858a2fba1cfb6588ff8922666ca",
       "sourceTree": "dc0eaf35a4c71d095d9922db89e7f0a429ad842d",
       "sourceLicense": "MIT",
-      "publicHistoryReview": "The complete pinned source tree is public. Original upstream commit history is retained separately.",
-      "importMode": "exact-tree-snapshot",
+      "publicHistoryReview": "The complete pinned source tree is public. Original upstream commit history is retained separately. Owner-approved exception 2027-01-01: a link to a private Notion page was removed from AGENTS.md, so destinationTree differs from sourceTree.",
+      "importMode": "sanitized-snapshot",
       "importCommit": "1c95bd8ccf4a6a93c366b8707cb1d0ff9c828717",
-      "destinationTree": "dc0eaf35a4c71d095d9922db89e7f0a429ad842d",
+      "destinationTree": "c0f0c5386b375cb448725db7e58de0efa792356e",
       "status": "skill-draft",
       "skills": [
         {
@@ -1404,10 +1404,10 @@
       "sourceCommit": "bf7077fbaa45ee795643757f1cb558fc5c78ccd0",
       "sourceTree": "cf5d36e86843f0fc196e8cf52134c628a71ba197",
       "sourceLicense": "MIT",
-      "publicHistoryReview": "The complete pinned source tree is public. Original upstream commit history is retained separately.",
-      "importMode": "exact-tree-snapshot",
+      "publicHistoryReview": "The complete pinned source tree is public. Original upstream commit history is retained separately. Owner-approved exception 2027-01-01: a link to a private Notion page was removed from AGENTS.md, so destinationTree differs from sourceTree.",
+      "importMode": "sanitized-snapshot",
       "importCommit": "1c95bd8ccf4a6a93c366b8707cb1d0ff9c828717",
-      "destinationTree": "cf5d36e86843f0fc196e8cf52134c628a71ba197",
+      "destinationTree": "c21041b51d68505fdecc7959eb590186b783337b",
       "status": "skill-draft",
       "skills": [
         {
@@ -1584,10 +1584,10 @@
       "sourceCommit": "6234e34d2bf5f2e2b798ea9a88de783525791b2b",
       "sourceTree": "efaee5fcb45a0a485e5c307e263d46c1b320ccc1",
       "sourceLicense": "MIT",
-      "publicHistoryReview": "The complete pinned source tree is public. Original upstream commit history is retained separately.",
-      "importMode": "exact-tree-snapshot",
+      "publicHistoryReview": "The complete pinned source tree is public. Original upstream commit history is retained separately. Owner-approved exception 2027-01-01: a link to a private Notion page was removed from AGENTS.md, so destinationTree differs from sourceTree.",
+      "importMode": "sanitized-snapshot",
       "importCommit": "1c95bd8ccf4a6a93c366b8707cb1d0ff9c828717",
-      "destinationTree": "efaee5fcb45a0a485e5c307e263d46c1b320ccc1",
+      "destinationTree": "07b95f3eecd91fa65d3d9b44f1a1288d444b6db7",
       "status": "skill-draft",
       "skills": [
         {
@@ -1674,10 +1674,10 @@
       "sourceCommit": "d046f8d86bae819682ea5e6ac6e59ddc22a05640",
       "sourceTree": "8e026697b99309c4a615f4c22415088c999ab0e1",
       "sourceLicense": "MIT",
-      "publicHistoryReview": "The complete pinned source tree is public. Original upstream commit history is retained separately.",
-      "importMode": "exact-tree-snapshot",
+      "publicHistoryReview": "The complete pinned source tree is public. Original upstream commit history is retained separately. Owner-approved exception 2027-01-01: a link to a private Notion page was removed from AGENTS.md, so destinationTree differs from sourceTree.",
+      "importMode": "sanitized-snapshot",
       "importCommit": "1c95bd8ccf4a6a93c366b8707cb1d0ff9c828717",
-      "destinationTree": "8e026697b99309c4a615f4c22415088c999ab0e1",
+      "destinationTree": "2b861bd093e1d3dbc0f561ddd05727e0c12ce6fe",
       "status": "skill-draft",
       "skills": [
         {
@@ -1764,10 +1764,10 @@
       "sourceCommit": "41e2126d690339b452ef1a2cb575dda2f7c4a0f9",
       "sourceTree": "c99d37fb255487e2111ac6172940f5dfbfd98db6",
       "sourceLicense": "MIT",
-      "publicHistoryReview": "The complete pinned source tree is public. Original upstream commit history is retained separately.",
-      "importMode": "exact-tree-snapshot",
+      "publicHistoryReview": "The complete pinned source tree is public. Original upstream commit history is retained separately. Owner-approved exception 2027-01-01: a link to a private Notion page was removed from AGENTS.md, so destinationTree differs from sourceTree.",
+      "importMode": "sanitized-snapshot",
       "importCommit": "1c95bd8ccf4a6a93c366b8707cb1d0ff9c828717",
-      "destinationTree": "c99d37fb255487e2111ac6172940f5dfbfd98db6",
+      "destinationTree": "91d94feedd917b7db143bc969fb5768dd0721596",
       "status": "skill-draft",
       "skills": [
         {
@@ -1944,10 +1944,10 @@
       "sourceCommit": "e36abcc46fe7dd2c028150af52feec2bcb49395d",
       "sourceTree": "89003f842bc8eccf50e2a2a3be4a459572c63d1c",
       "sourceLicense": "MIT",
-      "publicHistoryReview": "The complete pinned source tree is public. Original upstream commit history is retained separately.",
-      "importMode": "exact-tree-snapshot",
+      "publicHistoryReview": "The complete pinned source tree is public. Original upstream commit history is retained separately. Owner-approved exception 2027-01-01: a link to a private Notion page was removed from AGENTS.md, so destinationTree differs from sourceTree.",
+      "importMode": "sanitized-snapshot",
       "importCommit": "1c95bd8ccf4a6a93c366b8707cb1d0ff9c828717",
-      "destinationTree": "89003f842bc8eccf50e2a2a3be4a459572c63d1c",
+      "destinationTree": "69add35ee177cc0109d714331e1301fc23d67b41",
       "status": "skill-draft",
       "skills": [
         {
@@ -2034,10 +2034,10 @@
       "sourceCommit": "25fb973903ce1dd6079daea1047558940e7e3702",
       "sourceTree": "ae17e1008ac4be6582f13c5dd7feaf17fc743dab",
       "sourceLicense": "MIT",
-      "publicHistoryReview": "The complete pinned source tree is public. Original upstream commit history is retained separately.",
-      "importMode": "exact-tree-snapshot",
+      "publicHistoryReview": "The complete pinned source tree is public. Original upstream commit history is retained separately. Owner-approved exception 2027-01-01: a link to a private Notion page was removed from AGENTS.md, so destinationTree differs from sourceTree.",
+      "importMode": "sanitized-snapshot",
       "importCommit": "1c95bd8ccf4a6a93c366b8707cb1d0ff9c828717",
-      "destinationTree": "ae17e1008ac4be6582f13c5dd7feaf17fc743dab",
+      "destinationTree": "f48c430aad7861bbfc12f6b99d34f79f6ffd560e",
       "status": "skill-draft",
       "skills": [
         {
@@ -2124,10 +2124,10 @@
       "sourceCommit": "2d83d1fa4df48a7b6d49a46394c4e44d7a8fb4e2",
       "sourceTree": "af364e76895937ca056ca9b39b65cc0959b38b0a",
       "sourceLicense": "MIT",
-      "publicHistoryReview": "The complete pinned source tree is public. Original upstream commit history is retained separately.",
-      "importMode": "exact-tree-snapshot",
+      "publicHistoryReview": "The complete pinned source tree is public. Original upstream commit history is retained separately. Owner-approved exception 2027-01-01: a link to a private Notion page was removed from AGENTS.md, so destinationTree differs from sourceTree.",
+      "importMode": "sanitized-snapshot",
       "importCommit": "1c95bd8ccf4a6a93c366b8707cb1d0ff9c828717",
-      "destinationTree": "af364e76895937ca056ca9b39b65cc0959b38b0a",
+      "destinationTree": "bbc321d2bf801034e69ab804e6526f81987adde4",
       "status": "skill-draft",
       "skills": [
         {
@@ -2214,10 +2214,10 @@
       "sourceCommit": "d040a2bf3d26c214440cdbbfd8bd6a5b68fa0e0d",
       "sourceTree": "0cd6285b234429c589821ef9bbac8d8f3d9e0f83",
       "sourceLicense": "MIT",
-      "publicHistoryReview": "The complete pinned source tree is public. Original upstream commit history is retained separately.",
-      "importMode": "exact-tree-snapshot",
+      "publicHistoryReview": "The complete pinned source tree is public. Original upstream commit history is retained separately. Owner-approved exception 2027-01-01: a link to a private Notion page was removed from AGENTS.md, so destinationTree differs from sourceTree.",
+      "importMode": "sanitized-snapshot",
       "importCommit": "1c95bd8ccf4a6a93c366b8707cb1d0ff9c828717",
-      "destinationTree": "0cd6285b234429c589821ef9bbac8d8f3d9e0f83",
+      "destinationTree": "01f591916fa320f9d5e7c1ec1c2493090091b22b",
       "status": "skill-draft",
       "skills": [
         {
@@ -2349,10 +2349,10 @@
       "sourceCommit": "624b4a95d221e9f06b32fe4049bcf76a5f8a2f96",
       "sourceTree": "1b81c7cd24fc20a59dd76dcc407af85e9bc84cf9",
       "sourceLicense": "MIT",
-      "publicHistoryReview": "The complete pinned source tree is public. Original upstream commit history is retained separately.",
-      "importMode": "exact-tree-snapshot",
+      "publicHistoryReview": "The complete pinned source tree is public. Original upstream commit history is retained separately. Owner-approved exception 2027-01-01: a link to a private Notion page was removed from AGENTS.md, so destinationTree differs from sourceTree.",
+      "importMode": "sanitized-snapshot",
       "importCommit": "1c95bd8ccf4a6a93c366b8707cb1d0ff9c828717",
-      "destinationTree": "1b81c7cd24fc20a59dd76dcc407af85e9bc84cf9",
+      "destinationTree": "60ba089cca0e7e4e22611069a7d67161f8438d3a",
       "status": "skill-draft",
       "skills": [
         {

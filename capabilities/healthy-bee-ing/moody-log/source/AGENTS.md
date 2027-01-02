@@ -5,7 +5,7 @@
 - **Suite:** Glee-fully, Branch 06
 - **Child tool:** 06e, Moody Log
 - **Repository:** https://github.com/OKHP3/glee-fully-gpt06e-moody-log
-- **Notion anchor:** https://app.notion.com/p/ff376f884eb243f8ad391b9e44ce04e5
+- **Notion anchor:** private, link removed
 - **Current status:** Unknown. The repository contains documentation and agent skills, but no application implementation or target-specific deployment record.
 - **Repository kind:** Single Git repository. No nested Git repositories were found.
 

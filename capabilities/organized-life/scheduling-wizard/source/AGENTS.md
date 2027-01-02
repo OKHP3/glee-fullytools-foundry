@@ -7,7 +7,7 @@
 - **Product name:** Scheduling Wizard
 - **Parent tool:** Glee-fully Organized Life
 - **Repository:** https://github.com/OKHP3/glee-fully-gpt05d-scheduling-wizard
-- **Notion anchor:** https://app.notion.com/p/fa2a8f37468c4c67938aee23142f07cb
+- **Notion anchor:** private, link removed
 - **Current status:** Unclear. Recent Git activity exists, but the repository contains no application runtime, deployment configuration, or release metadata. Treat it as a documentation and prompt asset under maintenance.
 
 ## Purpose and product understanding

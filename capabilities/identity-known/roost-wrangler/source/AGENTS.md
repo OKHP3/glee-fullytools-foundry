@@ -6,7 +6,7 @@
 - Project label: 07b, Roost Wrangler.
 - Repository: `OKHP3/glee-fully-gpt07b-roost-wrangler`.
 - GitHub: <https://github.com/OKHP3/glee-fully-gpt07b-roost-wrangler>.
-- Notion anchor recorded by the existing project guidance: <https://app.notion.com/p/e97fa7c1eebe4b408ec73a3e4991f763>.
+- Notion anchor recorded by the existing project guidance: private, link removed.
 - Project status: unknown. The checkout is a documentation and agent-tooling skeleton, not a working application.
 
 ## Purpose and scope

@@ -16,7 +16,7 @@ evidence of an implemented application or runtime.
 - **Type:** Documentation and Agent Skill workbench for a productivity and
   life organization branch
 - **Repository:** https://github.com/OKHP3/glee-fully-gpt05-organized-life
-- **Notion anchor:** https://app.notion.com/p/677f3e4feec74c4abf29479659f34ca0
+- **Notion anchor:** private, link removed
 - **Current status, confirmed:** Early-stage documentation and Agent Skill
   workbench. It contains Markdown project material, orchestration prompts, and
   46 embedded Agent Skills, but no application source, root package manifest,

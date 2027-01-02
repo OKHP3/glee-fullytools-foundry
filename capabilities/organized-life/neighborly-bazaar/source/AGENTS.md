@@ -6,7 +6,7 @@
 - **Project:** 05f Neighborly Bazaar
 - **Repository type:** Single Git repository containing Custom GPT specifications, knowledge documents, and reusable agent skills. No nested repository was found.
 - **Primary purpose:** Documentation and configuration support for a seller-facing local resale assistant. This repository is not an executable marketplace application.
-- **Related context:** [GitHub repository](https://github.com/OKHP3/glee-fully-gpt05f-neighborly-bazaar) and [Notion anchor](https://app.notion.com/p/3c7d7432dafb442da75dd63fc030e5d5).
+- **Related context:** [GitHub repository](https://github.com/OKHP3/glee-fully-gpt05f-neighborly-bazaar) and Notion anchor (private, link removed).
 
 The Pulsebook records a public ChatGPT Custom GPT deployment dated 2025-10-14. That is historical deployment evidence, not proof that the deployment is currently live or healthy.
 

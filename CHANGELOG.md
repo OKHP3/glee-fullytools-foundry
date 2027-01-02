@@ -8,6 +8,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 ## [Unreleased]
 
 ### Changed, January 1, 2027
+- Eighteen preserved `AGENTS.md` files no longer link to private Notion pages. Their receipts and the migration register record the change as `sanitized-snapshot`.
 - `LICENSE.md` and the README now say that parts with their own license file, such as the Glee-fully Toolbox plugin, follow that license.
 - The Toolbox plugin test record includes an install straight from GitHub.
 - Glee-fully Toolbox 0.1.1: Menu Conductor scales an ingredient by only the portions that contain it, so a beef-free portion no longer adds beef to the shopping list. The separate Menu Conductor workflow plugin is unchanged.

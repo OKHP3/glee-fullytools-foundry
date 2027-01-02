@@ -4,8 +4,8 @@
   "sourceCommit": "41e2126d690339b452ef1a2cb575dda2f7c4a0f9",
   "sourceTree": "c99d37fb255487e2111ac6172940f5dfbfd98db6",
   "sourceLicense": "MIT",
-  "importMode": "exact-tree-snapshot",
-  "destinationTree": "c99d37fb255487e2111ac6172940f5dfbfd98db6",
+  "importMode": "sanitized-snapshot",
+  "destinationTree": "91d94feedd917b7db143bc969fb5768dd0721596",
   "importCommit": "1c95bd8ccf4a6a93c366b8707cb1d0ff9c828717",
   "initialImport": {
     "commit": "5a4de290c044d58ebd0a021a9a074de9f6ca60fd",
@@ -2238,8 +2238,8 @@
     },
     {
       "path": "AGENTS.md",
-      "gitBlob": "c6c48bd654ecb8ecbb97fb2f72bb0d92ead21e6e",
-      "sha256": "f0792764bb2ca0444d2c3e016ebd9d5750d1151763a453629004411f5b136f74",
+      "gitBlob": "072af50581021f27bfa6f4724cedd425f03825ee",
+      "sha256": "8106818e3e91598685d57b826b248b0a27794f33dd9e396f54bbd5fabe2ba4ab",
       "mode": "100644"
     },
     {

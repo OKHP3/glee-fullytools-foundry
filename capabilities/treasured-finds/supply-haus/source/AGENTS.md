@@ -6,7 +6,7 @@
 - Project code: 02f
 - Project name: Supply Haus
 - Repository: https://github.com/OKHP3/glee-fully-gpt02f-supply-haus
-- Notion anchor: https://app.notion.com/p/fb05ee9611b34f0d9f5e44fafabd0fae
+- Notion anchor: private, link removed
 - Related repository listed in existing guidance: https://github.com/OKHP3/glee-fully-gpt02-treasured-finds
 - Repository type: Git repository containing prompt/context artifacts and bundled agent skills
 - Current status: Early placeholder or planning state. The repository also contains a local 46-package Agent Skills workbench. No executable Supply Haus application is present.

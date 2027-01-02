@@ -5,7 +5,7 @@
 - Suite: Glee-fully, Branch 01
 - Type: GPT Tool-ette with documentation and reference data
 - Repository: https://github.com/OKHP3/glee-fully-gpt01b-resume-customizer
-- Notion anchor: https://app.notion.com/p/37ee9421e9dc429c8358b10f30e1e265
+- Notion anchor: private, link removed
 - Current status: Documentation-only prototype, based on the tracked files and the absence of an application manifest, runtime entry point, or test configuration.
 
 Related repositories:

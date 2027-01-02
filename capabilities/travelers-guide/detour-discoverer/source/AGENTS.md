@@ -75,7 +75,7 @@ Before claiming a product change is validated, first document or discover the re
 These links were present in the prior project guidance and were not independently verified from the repository contents:
 
 - GitHub: https://github.com/OKHP3/glee-fully-gpt04c-detour-discoverer
-- Notion anchor: https://app.notion.com/p/e80f1102e6b141e8a5ee2a8f7fedd6f5
+- Notion anchor: private, link removed
 - Related repository: https://github.com/OKHP3/glee-fully-gpt04-travelers-guide
 
 Treat those links as routing hints, not as proof of current product or organizational state.

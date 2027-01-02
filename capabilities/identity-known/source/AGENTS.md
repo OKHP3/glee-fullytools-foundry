@@ -7,7 +7,7 @@ Canonical agent guidance for the Glee-fully GPT Branch #07 repository.
 - Suite: Glee-fully
 - Branch: #07, Identity Known
 - Repository: https://github.com/OKHP3/glee-fully-gpt07-identity-known
-- Notion anchor: https://app.notion.com/p/95a027dc2ae54f3fa1d194ec284e424b
+- Notion anchor: private, link removed
 - License: MIT
 - Current status: early-stage and incomplete. No executable product has been identified in this repository.
 
