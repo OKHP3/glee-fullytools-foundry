@@ -7,6 +7,9 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+### Changed, January 2, 2027
+- Check text files out with LF on every computer, so Windows clones no longer list unchanged files as modified. A test checks the rule. No stored file changes.
+
 ### Changed, January 1, 2027
 - Eighteen preserved `AGENTS.md` files no longer link to private Notion pages. Their receipts and the migration register record the change as `sanitized-snapshot`.
 - `LICENSE.md` and the README now say that parts with their own license file, such as the Glee-fully Toolbox plugin, follow that license.
